@@ -49,6 +49,12 @@ android {
 
 dependencies {
     implementation 'androidx.recyclerview:recyclerview:1.3.2'
+    // Code On The Go's on-device Maven repository has POM-only entries for
+    // customview 1.0.0, collection 1.0.0 and profileinstaller 1.3.0, so pin
+    // the complete versions that are present in that repository.
+    implementation 'androidx.customview:customview:1.1.0'
+    implementation 'androidx.collection:collection:1.4.2'
+    implementation 'androidx.profileinstaller:profileinstaller:1.3.1'
     implementation 'com.google.android.gms:play-services-auth:22.0.0'
     implementation 'androidx.work:work-runtime:2.12.0'
 }
